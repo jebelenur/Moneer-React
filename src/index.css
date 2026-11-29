@@ -4,6 +4,13 @@
 
     /* colors */
     --color-primary: #141778;
+    --color-secondary: #FF5851;
+    --color-poporange: #F7931A;
+    --color-gray_1: #AEADAD;
+
+    --error-btn-bg: 110deg, #5F5FFF 17.83%, #460081 90.11%;
+    --navbar-hover-bg: 67deg, #FF357D -3.61%, #FF6F33 86.04%;
+    --footer-bg: 286deg, #2A2AFF -70.7%, #550096 78.49%;
     /* colors */
 
     /* font family */
@@ -12,11 +19,30 @@
     /* font family */
 
     /* responsive breakpoints */
-    --breakpoint-xs: "400px";
-    --breakpoint-sm: "576px";
-    --breakpoint-md: "768px";
-    --breakpoint-lg: "992px";
-    --breakpoint-xl: "1200px";
-    --breakpoint-2xl: "1400px";
+    --breakpoint-xs: 400px;
+    --breakpoint-sm: 576px;
+    --breakpoint-md: 768px;
+    --breakpoint-lg: 992px;
+    --breakpoint-xl: 1200px;
+    --breakpoint-2xl: 1400px;
     /* responsive breakpoints */
+}
+.container{
+    max-width: 1106px;
+    margin: 0 auto;
+}
+@media (max-width: 767.99px){
+    .container{
+        padding: 0 16px;
+    }
+}
+@media (min-width:768) and (max-width: 1153.99px){
+    .container{
+        padding: 0 24px;
+    }
+}
+@media (min-width:1154){
+    .container{ 
+        padding: 0 0;
+    }
 }
