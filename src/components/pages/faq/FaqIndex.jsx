@@ -7,8 +7,8 @@ const FaqIndex = () => {
   return (
     <>
       <BreadCrumbs title="FAQ" routeName="FAQ" parentRouteUrl='/' parentRouteName='Home'/>  
-      <FaqBody/>  
-      <FaqContactForm/>
+      {/* <FaqBody/>  
+      <FaqContactForm/> */}
     </>
   )
 }
