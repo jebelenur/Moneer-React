@@ -7,10 +7,14 @@
     --color-secondary: #FF5851;
     --color-poporange: #F7931A;
     --color-gray_1: #AEADAD;
+    --color-gray_2: #727272;
+    --color-blue_1 : #1920E0;
+    --color-black_2: #000619;
 
     --error-btn-bg: 110deg, #5F5FFF 17.83%, #460081 90.11%;
     --navbar-hover-bg: 67deg, #FF357D -3.61%, #FF6F33 86.04%;
     --footer-bg: 286deg, #2A2AFF -70.7%, #550096 78.49%;
+    --formbtn-bg: to right, #FF357D, #FF6F33 ;
     /* colors */
 
     /* font family */

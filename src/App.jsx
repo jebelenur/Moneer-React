@@ -3,6 +3,8 @@ import { Home } from "./components/Home"
 import About from "./components/About"
 import { Rootlayout } from "./components/layouts/Rootlayout"
 import Error from "./components/layouts/Error"
+import FaqIndex from "./components/pages/faq/FaqIndex"
+
 
 function App() {
 
@@ -11,8 +13,9 @@ function App() {
       <>
       <Route path="*" element={<Error/>}/>
       <Route element={<Rootlayout/>}>
-        <Route path="/about" element={<About/>}/>
         <Route path="/" element={<Home/>}/>
+        <Route path="/about" element={<About/>}/>
+        <Route path="/faq" element={<FaqIndex/>}/>
       </Route>
       </>
   ))
