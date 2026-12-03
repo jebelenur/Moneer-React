@@ -19,10 +19,10 @@ const Footer = () => {
   }
 
   return (
-    <footer className='py-[110px] bg-linear-(--footer-bg) relative'>
+    <footer className='py-16 lg:py-20 xl:py-24 2xl:py-[110px] bg-linear-(--footer-bg) relative'>
       <div className='container'>
-        <div className='flex justify-between'>
-          <div className='w-[285px]'>
+        <div className='grid grid-cols-1 lg:grid-cols-[285px_auto_360px] xl:grid-cols-[285px_auto_400px] gap-y-10 max-md:gap-x-10 max-lg:gap-x-20 justify-between'>
+          <div className=''>
             <Link to='/'>
               <Images src={logo} className=''/>
             </Link>
@@ -69,9 +69,9 @@ const Footer = () => {
               ))}
             </div>
           </div>
-          <div className='w-[440px]'>
+          <div className='sm:col-span-2 lg:col-span-1'>
             <Heading variant='h3' text="Recent news" className='mt-2 font-montserrat leading-normal text-white font-bold text-2xl capitalize'/>
-            <div className='mt-[22px] grid grid-cols-1 gap-y-[14px]'>
+            <div className='mt-[22px] grid md:grid-cols-2 lg:grid-cols-1 gap-y-[14px] gap-x-[10px]'>
               {
                 recentNews.map((item)=>(
                   <RecentNewsCard key={item.id} title={item.title} url={item.url} publishDate={item.publishDate}/>

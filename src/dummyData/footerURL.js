@@ -2,37 +2,37 @@ export const footerUrl = [
     {
         id: 1,
         label: "about us",
-        url: '#',
+        url: '/aboutus',
         isHot: false
     },
     {
         id: 2,
         label: "our services",
-        url: '#',
+        url: '/services',
         isHot: false
     },
     {
         id: 3,
         label: "price plans",
-        url: '#',
+        url: '/plans',
         isHot: true
     },
     {
         id: 4,
         label: "blog",
-        url: '#',
+        url: '/blog',
         isHot: false
     },
     {
         id: 5,
         label: "FAQ",
-        url: '#',
+        url: '/faq',
         isHot: false
     },
     {
         id: 6,
         label: "contact us",
-        url: '#',
+        url: '/contactus',
         isHot: false
     },
 ]

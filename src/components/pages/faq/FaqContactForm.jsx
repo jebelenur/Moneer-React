@@ -6,7 +6,7 @@ import Images from '../../ui/Images'
 
 const FaqContactForm = () => {
     
-    const inputStyle = `border border-[#C8C8C8] border-opacity-[73%] bg-[#F5F5F5] bg-opacity-[53%] rounded-[24px] py-2.5 px-4 font-normal font-lato text-base placeholder:text-gray_2 placeholder:font-lato`
+    const inputStyle = `border border-[#C8C8C8] border-opacity-[73%] bg-[#F5F5F5] bg-opacity-[53%] rounded-[24px] py-2.5 px-4 font-normal font-lato text-base placeholder:text-gray_2 placeholder:font-lato w-full`
 
     const [formData, setformData] = useState({
         name: "",
@@ -65,15 +65,15 @@ const FaqContactForm = () => {
     }
 
   return (
-    <section className='pt-[105px] pb-[180px] relative'>
-        <Images src={formshape} className='absolute right-0 top-1/2 -translate-y-1/2 max-w-[960px] max-h-[676px]' />
+    <section className='pt-14 lg:pt-[105px] pb-16 md:pt-20 2xl:pb-[180px] relative'>
+        <Images src={formshape} className='hidden lg:inline absolute right-0 top-1/2 -translate-y-1/2 max-w-[450px] 2xl:max-w-[650px] max-h-[676px]' />
         <div className="container">
-            <div className='grid grid-cols-[535px_auto] gap-x-[83px]'>
+            <div className='grid grid-cols-1 lg:grid-cols-[535px_auto] gap-x-[83px]'>
                 <div>
-                    <Heading variant='h3' text="Need More Answers?" className='text-blue_1 font-montserrat text-[42px] font-bold'/>
+                    <Heading variant='h3' text="Need More Answers?" className='text-blue_1 font-montserrat text-2xl sm:text-3xl md:text-[42px] font-bold'/>
                     <form onSubmit={handleSubmit}>
                         <textarea onChange={handleChange} value={formData.message} name="message" placeholder='Your Message' className='w-full border border-[#C8C8C8] border-opacity-[73%] bg-[#F5F5F5] bg-opacity-[53%] rounded-[24px] py-2.5 px-4 font-normal font-lato text-base placeholder:text-gray_2 placeholder:font-lato min-h-[219px] mt-4' ></textarea>
-                        <div className='mt-4 grid grid-cols-2 gap-x-2.5'>
+                        <div className='mt-4 grid grid-cols-1 sm:grid-cols-2 gap-y-4 gap-x-2.5'>
                             <div>
                                 <Input onChange={handleChange} value={formData.name} name="name" type="text" placeholder="Your Name" className={inputStyle} />
                                 {Error.name &&

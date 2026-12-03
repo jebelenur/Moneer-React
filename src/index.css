@@ -40,12 +40,12 @@
         padding: 0 16px;
     }
 }
-@media (min-width:768) and (max-width: 1153.99px){
+@media (min-width:768px) and (max-width: 1153.99px){
     .container{
         padding: 0 24px;
     }
 }
-@media (min-width:1154){
+@media (min-width:1154px){
     .container{ 
         padding: 0 0;
     }

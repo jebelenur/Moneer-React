@@ -9,7 +9,7 @@ export const menuData = [
     {
         id: 2,
         label: "about us",
-        url: '/about'
+        url: '/aboutus'
     },
     {
         id: 3,
