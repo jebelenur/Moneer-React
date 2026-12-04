@@ -4,6 +4,7 @@ import About from "./components/About"
 import { Rootlayout } from "./components/layouts/Rootlayout"
 import Error from "./components/layouts/Error"
 import FaqIndex from "./components/pages/faq/FaqIndex"
+import ContactUsIndex from "./components/pages/contactUs/ContactUsIndex"
 
 
 function App() {
@@ -16,6 +17,7 @@ function App() {
         <Route path="/" element={<Home/>}/>
         <Route path="/aboutus" element={<About/>}/>
         <Route path="/faq" element={<FaqIndex/>}/>
+        <Route path="/contactus" element={<ContactUsIndex/>}/>
       </Route>
       </>
   ))

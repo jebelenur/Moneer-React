@@ -81,7 +81,7 @@ const FaqContactForm = () => {
                                 }
                             </div>
                             <div>
-                                <Input onChange={handleChange} value={formData.email} name="email" type="email" placeholder="Your Name" className={inputStyle} />
+                                <Input onChange={handleChange} value={formData.email} name="email" type="email" placeholder="Your Email" className={inputStyle} />
                                 {Error.email &&
                                     <p className='text-red-500 font-lato font-bold text-sm mt-1 ml-1'>{Error.email}</p>
                                 }
