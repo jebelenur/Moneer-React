@@ -33,7 +33,7 @@ const FaqContactForm = () => {
     const handleSubmit = (e)=>{
         e.preventDefault()
 
-        let emailRegex = "/^[A-Za-z0-9_%+'-]+(?:\.[A-Za-z0-9_%+'-]+)*@(?:[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?\.)+[A-Za-z]{2,63}$/"
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 
         let newError = {
             name: "",
@@ -45,13 +45,13 @@ const FaqContactForm = () => {
         if(!formData.name.trim()){
             newError.name = "Name is required"
         }
-        if(formData.name.length > 16){
+        if(formData.name.trim().length > 16){
             newError.name = "Name must be less than 16 characters"
         }
         // email validation
         if(!formData.email.trim()){
             newError.email = "Email is required"
-        }else if (emailRegex.match(formData.email)){
+        }else if (!emailRegex.test(formData.email)){
             newError.email = "Valid Email required"
         }
 
